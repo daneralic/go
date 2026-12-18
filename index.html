@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="theme-color" content="#0D0C0D">
+<meta name="dl-base" content="">
+<title>Opening in app · Helix</title>
+<meta name="description" content="Tap to open this link in the app.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Helix">
+<meta property="og:title" content="Open in app">
+<meta property="og:description" content="Tap to open this link straight in the app.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Open in app">
+<meta name="twitter:description" content="Tap to open this link straight in the app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--onyx:#0D0C0D;--alab:#E1E1DF;--ice:#9CC0EA;--ink-3:#8B94A1;--line:rgba(225,225,223,.14)}
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--onyx);color:var(--alab);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+  body{display:flex;min-height:100%;background:
+    radial-gradient(70% 45% at 50% 0,rgba(156,192,234,.18),rgba(0,0,0,0) 70%),
+    radial-gradient(50% 40% at 0 100%,rgba(80,97,112,.22),rgba(0,0,0,0) 70%),var(--onyx)}
+  main{margin:auto;width:100%;max-width:420px;padding:calc(40px + env(safe-area-inset-top,0px)) 24px calc(40px + env(safe-area-inset-bottom,0px));text-align:center}
+  .lockup{display:inline-flex;align-items:center;gap:10px;color:var(--alab)}
+  .lockup svg{width:22px;height:22px;fill:currentColor}
+  .lockup span{font-size:13px;font-weight:300;letter-spacing:3.9px;text-transform:uppercase}
+  .micro{margin-top:56px;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--ice)}
+  h1{margin:12px 0 0;font-size:34px;line-height:42px;font-weight:200;letter-spacing:-.8px}
+  .sub{margin:12px auto 0;max-width:320px;font-size:14px;line-height:22px;color:var(--ink-3);overflow-wrap:anywhere}
+  .track{margin:28px auto 0;width:120px;height:2px;border-radius:2px;background:var(--line);overflow:hidden}
+  .fill{height:100%;width:0;background:var(--ice);box-shadow:0 0 12px rgba(156,192,234,.8)}
+  .run .fill{animation:fill var(--ms,1500ms) linear forwards}
+  @keyframes fill{to{width:100%}}
+  .acts{display:flex;flex-direction:column;gap:12px;margin-top:36px}
+  .btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;font-size:15px;font-weight:500;text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .15s,background .2s,border-color .2s}
+  .btn:active{transform:scale(.98)}
+  .pri{background:var(--ice);color:var(--onyx);box-shadow:0 8px 32px -10px rgba(156,192,234,.7)}
+  .sec{border:1px solid var(--line);color:var(--alab)}
+  .sec:hover{border-color:rgba(156,192,234,.5)}
+  .hint{margin-top:24px;font-size:12px;line-height:19px;color:var(--ink-3)}
+  .hint a{color:var(--ice)}
+  [hidden]{display:none!important}
+  pre{margin-top:28px;text-align:left;font-size:11px;white-space:pre-wrap;word-break:break-all;color:var(--ink-3)}
+  @media (prefers-reduced-motion:reduce){.run .fill{animation:none;width:100%}}
+</style>
+</head>
+<body>
+<main>
+  <div class="lockup"><svg viewBox="1465 602 254 254" aria-hidden="true"><path d="M 1599.730469 602 L 1584.257812 602 L 1584.257812 688.550781 L 1599.730469 688.550781 Z M 1599.730469 602 "/><path d="M 1584.269531 856 L 1599.742188 856 L 1599.742188 769.453125 L 1584.269531 769.453125 Z M 1584.269531 856 "/><path d="M 1551.550781 721.269531 L 1465 721.269531 L 1465 736.742188 L 1551.550781 736.742188 Z M 1551.550781 721.269531 "/><path d="M 1632.453125 721.269531 L 1632.453125 736.742188 L 1719 736.742188 L 1719 721.269531 Z M 1632.453125 721.269531 "/><path d="M 1636.617188 763.4375 C 1630.109375 756.875 1623.601562 750.265625 1617.078125 743.71875 C 1614.976562 741.613281 1613.945312 739.117188 1614 736.082031 L 1614 721.933594 C 1613.945312 718.898438 1614.976562 716.402344 1617.078125 714.296875 C 1623.585938 707.734375 1630.09375 701.128906 1636.617188 694.578125 C 1649.984375 681.109375 1663.296875 667.65625 1676.652344 654.191406 C 1679.882812 650.914062 1683.257812 647.683594 1686.632812 644.308594 C 1683.058594 640.777344 1679.785156 637.460938 1676.296875 634.03125 C 1675.027344 635.300781 1673.757812 636.628906 1672.429688 637.996094 C 1651.183594 659.441406 1629.839844 680.828125 1608.652344 702.371094 C 1603.851562 707.210938 1601.253906 713.378906 1600.140625 720.085938 C 1599.660156 722.894531 1599.433594 725.664062 1599.460938 728.386719 L 1599.460938 729.671875 C 1599.433594 732.382812 1599.660156 735.148438 1600.140625 737.972656 C 1601.269531 744.675781 1603.867188 750.847656 1608.652344 755.6875 C 1629.839844 777.230469 1651.183594 798.617188 1672.429688 820.058594 C 1673.757812 821.429688 1675.027344 822.757812 1676.296875 824.027344 C 1679.769531 820.597656 1683.058594 817.265625 1686.632812 813.75 C 1683.257812 810.375 1679.871094 807.144531 1676.652344 803.867188 C 1663.28125 790.402344 1649.96875 776.949219 1636.617188 763.480469 Z M 1636.617188 763.4375 "/><path d="M 1584.527344 728.359375 C 1584.554688 725.648438 1584.328125 722.882812 1583.847656 720.058594 C 1582.71875 713.351562 1580.121094 707.183594 1575.335938 702.339844 C 1554.148438 680.800781 1532.800781 659.414062 1511.558594 637.96875 C 1510.230469 636.601562 1508.960938 635.273438 1507.6875 634.003906 C 1504.214844 637.433594 1500.925781 640.765625 1497.355469 644.28125 C 1500.730469 647.652344 1504.117188 650.886719 1507.335938 654.160156 C 1520.703125 667.628906 1534.015625 681.082031 1547.371094 694.550781 C 1553.878906 701.113281 1560.386719 707.71875 1566.910156 714.269531 C 1569.011719 716.375 1570.042969 718.871094 1569.984375 721.90625 L 1569.984375 736.050781 C 1570.027344 739.085938 1568.996094 741.585938 1566.894531 743.6875 C 1560.386719 750.253906 1553.878906 756.859375 1547.355469 763.410156 C 1533.988281 776.878906 1520.675781 790.332031 1507.320312 803.796875 C 1504.089844 807.074219 1500.714844 810.304688 1497.34375 813.679688 C 1500.914062 817.207031 1504.1875 820.527344 1507.675781 823.957031 C 1508.945312 822.6875 1510.214844 821.359375 1511.542969 819.988281 C 1532.789062 798.546875 1554.132812 777.160156 1575.320312 755.617188 C 1580.121094 750.777344 1582.71875 744.605469 1583.835938 737.902344 C 1584.3125 735.09375 1584.539062 732.324219 1584.511719 729.601562 L 1584.511719 728.316406 Z M 1584.527344 728.359375 "/></svg><span>Helix</span></div>
+  <p class="micro" id="micro">Deep link</p>
+  <h1 id="title">Opening…</h1>
+  <p class="sub" id="sub"></p>
+  <div class="track" id="track"><div class="fill"></div></div>
+  <div class="acts" id="acts" hidden>
+    <a class="btn pri" id="open" href="#">Open</a>
+    <a class="btn sec" id="web" href="#">Continue on the web</a>
+  </div>
+  <p class="hint" id="hint" hidden></p>
+  <pre id="debug" hidden></pre>
+</main>
+<script>
+/* Helix deep link core: parse a target URL, detect the device and in-app browser, and build the
+   app link. Pure functions, no DOM. Inlined into site/index.html, site/404.html and the canvas
+   generator page by build.py; loaded directly by tests/test_core.mjs. */
+(function (root) {
+  'use strict';
+
+  var PLATFORMS = {
+    youtube:   { name: 'YouTube',   android: 'com.google.android.youtube' },
+    instagram: { name: 'Instagram', android: 'com.instagram.android' },
+    tiktok:    { name: 'TikTok',    android: 'com.zhiliaoapp.musically' },
+    spotify:   { name: 'Spotify',   android: 'com.spotify.music' },
+    whatsapp:  { name: 'WhatsApp',  android: null },   // no package: WhatsApp and WhatsApp Business both qualify
+    telegram:  { name: 'Telegram',  android: null },   // no package: Telegram, Telegram X, etc.
+    web:       { name: 'the browser', android: null }
+  };
+
+  /* ---------- environment ---------- */
+
+  function detectEnv(ua, maxTouchPoints) {
+    ua = ua || '';
+    var ipadOS = /Macintosh/.test(ua) && (maxTouchPoints || 0) > 1;
+    var os = /iPhone|iPad|iPod/.test(ua) || ipadOS ? 'ios' : /Android/i.test(ua) ? 'android' : 'desktop';
+    var inApp = null;
+    if (/Instagram/i.test(ua)) inApp = 'instagram';
+    else if (/FBAN|FBAV|FB_IAB|FBIOS|FB4A|FBMD/.test(ua)) inApp = 'facebook';
+    else if (/musical_ly|Bytedance|BytedanceWebview|TikTok|trill_/i.test(ua)) inApp = 'tiktok';
+    else if (/LinkedInApp/i.test(ua)) inApp = 'linkedin';
+    else if (/Twitter|TwitterAndroid/i.test(ua)) inApp = 'twitter';
+    else if (/Barcelona/.test(ua)) inApp = 'threads';
+    else if (/Snapchat/i.test(ua)) inApp = 'snapchat';
+    else if (os === 'android' && /; wv\)/.test(ua)) inApp = 'webview';
+    return { os: os, inApp: inApp, mobile: os !== 'desktop' };
+  }
+
+  var IN_APP_NAMES = {
+    instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok', linkedin: 'LinkedIn',
+    twitter: 'X', threads: 'Threads', snapchat: 'Snapchat', webview: 'this app'
+  };
+
+  /* In-app browsers that ignore a scripted (no-tap) jump to another app. There the page waits for
+     a tap on Open instead of falling back to the web on its own. */
+  function needsTap(env) {
+    return env.inApp === 'tiktok' || (env.inApp === 'linkedin' && env.os === 'android');
+  }
+
+  /* ---------- helpers ---------- */
+
+  function b64urlEncode(str) {
+    var bytes = typeof TextEncoder !== 'undefined' ? new TextEncoder().encode(str) : Buffer.from(str, 'utf8');
+    var bin = '';
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    var b = typeof btoa !== 'undefined' ? btoa(bin) : Buffer.from(bin, 'binary').toString('base64');
+    return b.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+
+  function b64urlDecode(s) {
+    s = String(s || '').replace(/-/g, '+').replace(/_/g, '/');
+    while (s.length % 4) s += '=';
+    var bin = typeof atob !== 'undefined' ? atob(s) : Buffer.from(s, 'base64').toString('binary');
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return typeof TextDecoder !== 'undefined' ? new TextDecoder().decode(bytes) : Buffer.from(bytes).toString('utf8');
+  }
+
+  // Instagram shortcode (the code in /p/<code>/ or /reel/<code>/) -> numeric media id for instagram://media?id=
+  function igShortcodeToId(code) {
+    if (typeof BigInt === 'undefined') return null;
+    var abc = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+    code = String(code).slice(0, 11); // longer codes carry a private-post suffix
+    var id = BigInt(0);
+    for (var i = 0; i < code.length; i++) {
+      var v = abc.indexOf(code[i]);
+      if (v < 0) return null;
+      id = id * BigInt(64) + BigInt(v);
+    }
+    return id.toString();
+  }
+
+  function cleanHost(h) { return String(h || '').toLowerCase().replace(/^(www|m|mobile)\./, ''); }
+
+  /* ---------- target parsing ---------- */
+
+  function parseTarget(raw) {
+    var u;
+    try { u = new URL(String(raw || '').trim()); } catch (e) { return { ok: false, error: 'Not a valid URL' }; }
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return { ok: false, error: 'Only http and https links' };
+    var host = cleanHost(u.hostname);
+    var segs = u.pathname.split('/').filter(Boolean);
+    var q = u.searchParams;
+    var t = { ok: true, url: u.href, platform: 'web', kind: 'page', label: host };
+
+    // YouTube
+    if (host === 'youtube.com' || host === 'music.youtube.com' || host === 'youtu.be' || host === 'youtube-nocookie.com') {
+      t.platform = 'youtube';
+      var vid = null, time = q.get('t') || q.get('start');
+      if (host === 'youtu.be' && segs[0]) vid = segs[0];
+      else if (segs[0] === 'watch' && q.get('v')) vid = q.get('v');
+      else if (/^(shorts|live|embed|v)$/.test(segs[0] || '') && segs[1]) { vid = segs[1]; if (segs[0] === 'shorts') t.kind = 'short'; }
+      if (vid) {
+        if (t.kind !== 'short') t.kind = 'video';
+        t.id = vid;
+        var path = t.kind === 'short' ? 'shorts/' + vid : 'watch?v=' + encodeURIComponent(vid);
+        if (q.get('list') && t.kind === 'video') path += '&list=' + encodeURIComponent(q.get('list'));
+        if (time) path += (path.indexOf('?') > -1 ? '&' : '?') + 't=' + encodeURIComponent(time);
+        t.path = path;
+      } else if (segs[0] === 'playlist' && q.get('list')) {
+        t.kind = 'playlist'; t.id = q.get('list'); t.path = 'playlist?list=' + encodeURIComponent(t.id);
+      } else if (segs[0] && segs[0].charAt(0) === '@') {
+        t.kind = 'channel'; t.id = segs[0]; t.path = segs.slice(0, 2).join('/');
+      } else if (/^(channel|c|user)$/.test(segs[0] || '') && segs[1]) {
+        t.kind = 'channel'; t.id = segs[1]; t.path = segs.slice(0, 3).join('/');
+      } else {
+        t.kind = 'page'; t.path = (segs.join('/') + u.search).replace(/^\//, '');
+      }
+      t.web = 'https://www.youtube.com/' + t.path;
+      t.label = t.kind === 'channel' ? t.id : t.kind + ' ' + (t.id || '');
+      return t;
+    }
+
+    // Instagram
+    if (host === 'instagram.com' || host === 'instagr.am') {
+      t.platform = 'instagram';
+      if (/^(p|reel|reels|tv)$/.test(segs[0] || '') && segs[1]) {
+        t.kind = segs[0] === 'p' ? 'post' : 'reel'; t.id = segs[1];
+        t.mediaId = igShortcodeToId(segs[1]);
+        t.web = 'https://www.instagram.com/' + (segs[0] === 'reels' ? 'reel' : segs[0]) + '/' + segs[1] + '/';
+      } else if (segs[1] && /^(p|reel)$/.test(segs[1]) && segs[2]) { // /<user>/p/<code>/
+        t.kind = segs[1] === 'p' ? 'post' : 'reel'; t.id = segs[2]; t.mediaId = igShortcodeToId(segs[2]);
+        t.web = 'https://www.instagram.com/' + segs[1] + '/' + segs[2] + '/';
+      } else if (segs[0] && /^[A-Za-z0-9._]{1,30}$/.test(segs[0]) && !/^(explore|accounts|stories|direct|about|legal)$/.test(segs[0])) {
+        t.kind = 'profile'; t.id = segs[0]; t.web = 'https://www.instagram.com/' + segs[0] + '/';
+      } else { t.kind = 'page'; t.web = u.href; }
+      t.label = t.kind === 'profile' ? '@' + t.id : t.kind + ' ' + (t.id || '');
+      return t;
+    }
+
+    // TikTok
+    if (host === 'tiktok.com' || host === 'vm.tiktok.com' || host === 'vt.tiktok.com') {
+      t.platform = 'tiktok'; t.web = u.href.split('?')[0];
+      var vi = segs.indexOf('video');
+      if (segs[0] && segs[0].charAt(0) === '@' && vi === 1 && segs[2]) { t.kind = 'video'; t.id = segs[2]; t.user = segs[0]; }
+      else if (segs[0] && segs[0].charAt(0) === '@') { t.kind = 'profile'; t.id = segs[0]; }
+      else if (host !== 'tiktok.com') { t.kind = 'short-link'; t.web = u.href; }
+      t.label = t.kind === 'profile' ? t.id : t.kind + ' ' + (t.id || '');
+      return t;
+    }
+
+    // Spotify
+    if (host === 'open.spotify.com' || host === 'spotify.link') {
+      t.platform = 'spotify'; t.web = u.href.split('?')[0];
+      var s = segs[0] && /^intl-/.test(segs[0]) ? segs.slice(1) : segs;
+      if (/^(track|album|playlist|artist|episode|show|user)$/.test(s[0] || '') && s[1]) {
+        t.kind = s[0]; t.id = s[1]; t.web = 'https://open.spotify.com/' + s[0] + '/' + s[1];
+      } else t.kind = 'page';
+      t.label = t.kind + (t.id ? ' ' + t.id : '');
+      return t;
+    }
+
+    // WhatsApp
+    if (host === 'wa.me' || host === 'api.whatsapp.com' || host === 'whatsapp.com' || host === 'web.whatsapp.com') {
+      t.platform = 'whatsapp'; t.kind = 'chat';
+      var phone = host === 'wa.me' ? (segs[0] || '') : (q.get('phone') || '');
+      t.phone = phone.replace(/[^0-9]/g, '');
+      t.text = q.get('text') || '';
+      if (host === 'wa.me' && segs[0] === 'message') { t.kind = 'page'; t.phone = ''; }
+      t.web = 'https://wa.me/' + t.phone + (t.text ? '?text=' + encodeURIComponent(t.text) : '');
+      if (t.kind === 'page') t.web = u.href;
+      t.label = t.phone ? '+' + t.phone : 'share';
+      return t;
+    }
+
+    // Telegram
+    if (host === 't.me' || host === 'telegram.me' || host === 'telegram.dog') {
+      t.platform = 'telegram'; t.web = 'https://t.me/' + segs.join('/');
+      if (segs[0] === 'joinchat' && segs[1]) { t.kind = 'invite'; t.id = segs[1]; }
+      else if (segs[0] && segs[0].charAt(0) === '+') { t.kind = 'invite'; t.id = segs[0].slice(1); }
+      else if (segs[0] === 's' && segs[1]) { t.kind = 'channel'; t.id = segs[1]; t.web = 'https://t.me/' + segs[1]; }
+      else if (segs[0]) { t.kind = segs[1] && /^\d+$/.test(segs[1]) ? 'post' : 'chat'; t.id = segs[0]; t.post = segs[1]; }
+      else t.kind = 'page';
+      t.label = t.kind === 'invite' ? 'invite' : '@' + (t.id || '');
+      return t;
+    }
+
+    t.web = u.href;
+    return t;
+  }
+
+  /* ---------- app link ---------- */
+
+  function stripScheme(url) { return url.replace(/^https?:\/\//, ''); }
+
+  function androidIntent(hostPath, scheme, pkg, fallback) {
+    return 'intent://' + hostPath + '#Intent;' + (pkg ? 'package=' + pkg + ';' : '') + 'scheme=' + scheme +
+      ';S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end';
+  }
+
+  // iOS custom-scheme URL for a parsed target, or null when no reliable scheme exists.
+  function iosAppUrl(t) {
+    switch (t.platform) {
+      case 'youtube': return 'youtube://www.youtube.com/' + t.path;
+      case 'instagram':
+        if (t.kind === 'profile') return 'instagram://user?username=' + encodeURIComponent(t.id);
+        if (t.mediaId) return 'instagram://media?id=' + t.mediaId;
+        return null;
+      case 'tiktok': return t.kind === 'video' ? 'snssdk1233://aweme/detail/' + t.id : null;
+      case 'spotify': return t.id ? 'spotify:' + t.kind + ':' + t.id : null;
+      case 'whatsapp':
+        if (t.kind !== 'chat') return null;
+        return 'whatsapp://send?' + (t.phone ? 'phone=' + t.phone : '') + (t.text ? (t.phone ? '&' : '') + 'text=' + encodeURIComponent(t.text) : '');
+      case 'telegram':
+        if (t.kind === 'invite') return 'tg://join?invite=' + encodeURIComponent(t.id);
+        if (t.id) return 'tg://resolve?domain=' + encodeURIComponent(t.id) + (t.post ? '&post=' + t.post : '');
+        return null;
+    }
+    return null;
+  }
+
+  // Android intent:// URL (opens the app, Chrome falls back to the web page by itself).
+  function androidAppUrl(t) {
+    var P = PLATFORMS[t.platform];
+    switch (t.platform) {
+      case 'youtube': case 'instagram': case 'tiktok': case 'spotify':
+        if (t.kind === 'page' && t.platform !== 'youtube') return null;
+        return androidIntent(stripScheme(t.web), 'https', P.android, t.web);
+      case 'whatsapp': {
+        var w = iosAppUrl(t); // whatsapp://send?...
+        return w ? androidIntent(w.replace('whatsapp://', ''), 'whatsapp', null, t.web) : null;
+      }
+      case 'telegram': {
+        var g = iosAppUrl(t); // tg://resolve?...
+        return g ? androidIntent(g.replace('tg://', ''), 'tg', null, t.web) : null;
+      }
+    }
+    return null;
+  }
+
+  /* The full plan for one tap: where to try first, where to fall back, and how the page behaves. */
+  function buildPlan(raw, env) {
+    var t = typeof raw === 'string' ? parseTarget(raw) : raw;
+    if (!t.ok) return { ok: false, error: t.error };
+    var P = PLATFORMS[t.platform] || PLATFORMS.web;
+    var plan = {
+      ok: true, platform: t.platform, appName: P.name, kind: t.kind, web: t.web || t.url,
+      app: null, mode: 'redirect', autoTry: false, fallbackMs: 1500, escape: null
+    };
+    if (env.os === 'ios') plan.app = iosAppUrl(t);
+    else if (env.os === 'android') plan.app = androidAppUrl(t);
+    if (plan.app) {
+      plan.mode = 'app';
+      plan.autoTry = !needsTap(env);
+      plan.fallbackMs = plan.autoTry ? 1500 : 0; // 0 = wait for a tap, never auto-leave
+    }
+    // Android in-app browsers: offer "Open in Chrome" (works in most of them) as the escape hatch.
+    if (env.os === 'android' && env.inApp) {
+      plan.escape = 'intent://' + stripScheme(plan.web) + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(plan.web) + ';end';
+    }
+    return plan;
+  }
+
+  function linkFor(base, slugOrUrl, isUrl) {
+    base = String(base || '').replace(/\/?$/, '/');
+    return isUrl ? base + '?u=' + b64urlEncode(slugOrUrl) : base + slugOrUrl;
+  }
+
+  var DL = {
+    PLATFORMS: PLATFORMS, IN_APP_NAMES: IN_APP_NAMES, detectEnv: detectEnv, needsTap: needsTap,
+    parseTarget: parseTarget, buildPlan: buildPlan, iosAppUrl: iosAppUrl, androidAppUrl: androidAppUrl,
+    b64urlEncode: b64urlEncode, b64urlDecode: b64urlDecode, igShortcodeToId: igShortcodeToId, linkFor: linkFor
+  };
+  if (typeof module !== 'undefined' && module.exports) module.exports = DL;
+  root.DL = DL;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var params = new URLSearchParams(location.search);
+  var DEBUG = params.get('debug') === '1';
+  var navs = window.__navs = [];
+  var t0 = Date.now();
+
+  // In debug mode nothing navigates: every jump is recorded so tests can read the sequence.
+  function go(url, how) {
+    navs.push({ url: url, how: how, at: Date.now() - t0 });
+    if (DEBUG) { $('debug').textContent = JSON.stringify({ plan: window.__plan, navs: navs }, null, 1); document.body.setAttribute('data-navs', JSON.stringify(navs)); return; }
+    if (how === 'replace') location.replace(url); else location.href = url;
+  }
+
+  function base() {
+    var meta = document.querySelector('meta[name="dl-base"]');
+    var b = meta && meta.content && meta.content.indexOf('{{') < 0 ? meta.content : '';
+    if (!b) {
+      if (/\.github\.io$/.test(location.hostname)) { var seg = location.pathname.split('/')[1]; b = '/' + (seg ? seg + '/' : ''); }
+      else b = '/';
+    }
+    return b.replace(/\/?$/, '/');
+  }
+
+  function slugFromPath() {
+    var b = base(), p = location.pathname;
+    if (p.indexOf(b) === 0) p = p.slice(b.length); else if (b !== '/' && p + '/' === b) p = '';
+    p = p.replace(/^\/+|\/+$/g, '').replace(/(^|\/)(index|404)\.html$/, '');
+    return decodeURIComponent(p).toLowerCase();
+  }
+
+  function show(title, sub, micro) {
+    $('title').textContent = title;
+    $('sub').textContent = sub || '';
+    if (micro) $('micro').textContent = micro;
+  }
+
+  function notFound(msg) {
+    $('track').hidden = true;
+    show('Link not found', msg || 'This link does not exist or was removed.', 'Helix links');
+    document.title = 'Link not found · Helix';
+  }
+
+  function shortLabel(url) {
+    try { var u = new URL(url); return (u.hostname.replace(/^www\./, '') + u.pathname + u.search).replace(/\/$/, '').slice(0, 80); }
+    catch (e) { return url; }
+  }
+
+  function run(target, title) {
+    var env = DL.detectEnv(navigator.userAgent, navigator.maxTouchPoints);
+    var plan = DL.buildPlan(target, env);
+    window.__plan = plan; window.__env = env;
+    if (DEBUG) { $('debug').hidden = false; $('debug').textContent = JSON.stringify({ env: env, plan: plan }, null, 1); document.body.setAttribute('data-plan', JSON.stringify(plan)); }
+    if (!plan.ok) return notFound('That link points to something that is not a web address.');
+
+    var label = title || shortLabel(plan.web);
+    if (plan.mode !== 'app') {
+      show('Opening…', label, env.mobile && plan.platform !== 'web' ? plan.appName : 'Redirecting');
+      $('acts').hidden = false; $('open').hidden = true; $('web').textContent = 'Continue'; $('web').href = plan.web;
+      go(plan.web, 'replace');
+      return;
+    }
+
+    document.title = 'Opening in ' + plan.appName + ' · Helix';
+    show('Opening in ' + plan.appName + '…', label, plan.appName);
+    $('open').href = plan.app; $('open').textContent = 'Open in ' + plan.appName;
+    $('web').href = plan.web;
+    $('acts').hidden = false;
+
+    var where = env.inApp ? DL.IN_APP_NAMES[env.inApp] : null;
+    if (plan.escape) {
+      $('hint').innerHTML = 'Stuck in ' + where + '? <a id="esc" href="#">Open in Chrome</a>';
+      $('esc').href = plan.escape;
+      $('hint').hidden = false;
+    } else if (env.os === 'ios' && where) {
+      $('hint').textContent = plan.autoTry ? 'Nothing happening? Tap Open above, or tap ••• and choose Open in browser.'
+        : where + ' needs a tap to open apps. If Open does nothing, tap ••• and choose Open in browser.';
+      $('hint').hidden = false;
+    }
+
+    var left = false;
+    function away() { left = true; }
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') away(); });
+    window.addEventListener('pagehide', away);
+    window.addEventListener('blur', away);
+    // Back from the app (or the browser restored the page): stay put and let the buttons work.
+    window.addEventListener('pageshow', function (e) { if (e.persisted) { $('track').hidden = true; show('Opened in ' + plan.appName, label, plan.appName); } });
+
+    if (!plan.autoTry) {
+      // This in-app browser ignores scripted jumps: wait for a tap.
+      $('track').hidden = true;
+      show('Open in ' + plan.appName, label, plan.appName);
+      return;
+    }
+
+    $('track').style.setProperty('--ms', plan.fallbackMs + 'ms');
+    $('track').classList.add('run');
+    go(plan.app, 'assign');
+    setTimeout(function () {
+      if (left || document.visibilityState === 'hidden') return;
+      go(plan.web, 'replace'); // still here after 1.5s: the app did not open, use the web page
+    }, plan.fallbackMs);
+  }
+
+  var u = params.get('u');
+  if (u) {
+    var target;
+    try { target = DL.b64urlDecode(u); } catch (e) { return notFound('This link is damaged.'); }
+    return run(target, params.get('t') || '');
+  }
+  var slug = params.get('s') || slugFromPath();
+  if (!slug) {
+    $('track').hidden = true;
+    show('Helix links', 'Short links that open straight in the app.', 'Helix');
+    document.title = 'Helix links';
+    return;
+  }
+  if (!/^[a-z0-9-]{2,40}$/.test(slug)) return notFound();
+  fetch(base() + 'links.json', { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (links) {
+      var entry = links && Object.prototype.hasOwnProperty.call(links, slug) ? links[slug] : null;
+      if (!entry || !entry.url) return notFound();
+      run(entry.url, entry.title || '');
+    })
+    .catch(function () { notFound('Could not load this link. Check your connection and try again.'); });
+})();
+</script>
+</body>
+</html>
