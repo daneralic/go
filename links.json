@@ -3,5 +3,10 @@
   "url": "https://youtu.be/HsZiEdyM6tk?si=gJrR8XTof7-QCSyn",
   "title": "YouTube video",
   "created": "2026-12-18T18:25:15Z"
+ },
+ "test": {
+  "url": "https://www.youtube.com/",
+  "title": "Test link (YouTube home)",
+  "created": "2026-12-18T18:27:07Z"
  }
 }
